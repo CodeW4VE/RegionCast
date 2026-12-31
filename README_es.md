@@ -23,8 +23,8 @@ sin dejar entrar a nadie al servidor de verdad.
 
 ## Instalación
 
-- Minecraft 1.21 / 1.21.1 o 26.3, Fabric y [Fabric API](https://modrinth.com/mod/fabric-api).
-  Java 21 para 1.21; Java 25 y Fabric Loader 0.19.5+ para 26.3.
+- Minecraft 1.21 / 1.21.1, 26.3, 26.4 o 26.4.1, Fabric y [Fabric API](https://modrinth.com/mod/fabric-api).
+  Java 21 para 1.21; Java 25 y Fabric Loader 0.19.5+ para 26.3. Usa Loader 0.20.1+ para 26.4 y 26.4.1.
 - El jar va en el servidor destino (el mirror). En tu cliente es opcional y agrega el mapa; sin
   él todo funciona por `/rc`.
 - El servidor destino tiene que poder leer los archivos del mundo de origen (un VPS o una máquina

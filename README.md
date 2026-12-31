@@ -1,7 +1,7 @@
 # RegionCast
 
 [![Release](https://img.shields.io/github/v/release/CodeW4VE/RegionCast?label=release)](https://github.com/CodeW4VE/RegionCast/releases)
-![Minecraft](https://img.shields.io/badge/minecraft-1.21%20and%2026.3-62B47A)
+![Minecraft](https://img.shields.io/badge/minecraft-1.21%20to%2026.4.1-62B47A)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Keep a mirror server up to date by copying only the regions that changed, picked on a map.
@@ -23,8 +23,8 @@ letting people into the real server.
 
 ## Installation
 
-- Minecraft 1.21 / 1.21.1 or 26.3, Fabric and [Fabric API](https://modrinth.com/mod/fabric-api).
-  Java 21 for 1.21; Java 25 and Fabric Loader 0.19.5+ for 26.3.
+- Minecraft 1.21 / 1.21.1, 26.3, 26.4 or 26.4.1, Fabric and [Fabric API](https://modrinth.com/mod/fabric-api).
+  Java 21 for 1.21; Java 25 and Fabric Loader 0.19.5+ for 26.3. Use Loader 0.20.1+ for 26.4 and 26.4.1.
 - The jar goes on the destination server (the mirror). On your client it is optional and adds the
   map; without it everything works through `/rc`.
 - The destination server must be able to read the source world's files (a VPS or a dedicated
