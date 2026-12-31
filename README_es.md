@@ -8,7 +8,7 @@ Mantené al día un servidor espejo copiando solo las regiones que cambiaron, el
 
 *[Read in English](README.md)*
 
-![El mapa: rojo cambió desde la última copia, dorado está en cola, azul nunca se copió](docs/map.png)
+![Tres regiones cambiadas a la cola en el mapa y Update; el espejo se reinicia con el pueblo que faltaba](docs/regioncast.gif)
 
 - Un mapa del mundo donde cada casilla es un region file: rojo si cambió desde la última copia,
   azul si nunca se copió, dorado si está en cola. Acercando, elegís chunks sueltos.
